@@ -7,6 +7,8 @@ argument-hint: "<deviation description or investigation context>"
 
 Guided root cause analysis for cold chain quality events. Walks through structured methodologies to identify systemic causes rather than surface-level explanations.
 
+This is the most interactive command in the plugin. The user does the thinking — the tool coaches, pushes back on weak answers, and keeps the analysis moving toward systemic causes. The output documents the user's analysis, not a generated one.
+
 ## Invocation
 
 ```
@@ -23,6 +25,12 @@ Ask the user to describe the deviation event:
 - What product(s) were affected?
 - What was the immediate cause? (the thing that directly caused the temperature excursion)
 
+#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+
+If the user references a deviation ID or an existing investigation, search for the investigation report. Pull the event description and any work already done rather than making the user re-state it. Present what you find: "I found the investigation report for this deviation — does this event description match what you're analyzing?"
+
+Also search for previous investigations involving the same product, carrier, lane, or facility. If this event looks similar to something that's happened before, surface it early — it changes the methodology recommendation in Step 2 (recurring events should use Fishbone, not 5-Why).
+
 ### Step 2: Select Methodology
 
 Based on the event complexity, recommend a methodology:
@@ -30,6 +38,8 @@ Based on the event complexity, recommend a methodology:
 - **5-Why**: Default for most deviations. Start here unless the event is clearly complex or recurring.
 - **Fishbone (Ishikawa)**: Recommend when multiple contributing factors are apparent, when the deviation has recurred despite previous corrections, or when the 5-Why reaches a dead end.
 - **Fault Tree**: Recommend for critical deviations, events with patient safety implications, or when a formal analysis is required for regulatory purposes.
+
+If previous similar investigations were found in Step 1, factor them into the recommendation. A deviation that looks like a first-time event might actually be a recurrence — that changes the approach.
 
 Ask the user which approach they'd like to use, or proceed with the recommended one.
 
@@ -72,6 +82,16 @@ After mapping all contributing factors, ask: "Which of these factors, if they ha
 4. Continue decomposition until reaching basic events
 5. Identify the critical path — which branch of failures actually led to the event?
 
+#### Document search during analysis (if ~~Office Suite~~ or ~~Document Management~~ connected)
+
+As the analysis progresses and a direction emerges, search for supporting evidence:
+
+- **Relevant SOPs**: If the analysis is pointing toward a procedure gap, find the actual SOP. The user saying "the procedure doesn't cover this" is stronger when you can show the procedure and confirm the gap exists. It also catches the opposite case — sometimes the procedure does cover it and the issue is compliance, not documentation. Those are different root causes with different CAPAs.
+- **Equipment records**: If the analysis is pointing toward equipment, search for maintenance logs, calibration records, or qualification documents for the specific equipment involved.
+- **Previous root cause analyses**: If a similar root cause was identified before, surface the previous analysis. "This is the third time 'gel pack conditioning' has come up as a root cause — the previous CAPAs may not have been effective" is exactly the kind of pattern recognition a senior does from memory.
+
+Present findings as they become relevant to the conversation — don't dump everything at once. The goal is to support the user's thinking in real time, not front-load information.
+
 ### Step 4: Validate the Root Cause
 
 Before finalizing, test the root cause:
@@ -81,9 +101,13 @@ Before finalizing, test the root cause:
 - **Scope test**: Could this root cause be causing problems in other areas we haven't identified?
 - **Specificity test**: Is the root cause specific enough to design an actionable CAPA? ("Inadequate procedures" is too vague. "Shipping procedure does not specify carrier service level for cold chain products" is actionable.)
 
+#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+
+The scope test benefits most from document access. Search for other processes, products, or locations where the identified root cause could be creating the same vulnerability. If the root cause is "shipping procedure doesn't specify carrier service level," search for other shipping or logistics procedures with the same gap. Surface what you find so the user can assess scope realistically rather than guessing.
+
 ### Step 5: Document and Recommend
 
-Output the completed root cause analysis:
+Output the root cause analysis as a working document. This captures the analysis the user walked through — it should reflect their reasoning, not a generated summary.
 
 ```
 ## Root Cause Analysis
@@ -110,6 +134,11 @@ Output the completed root cause analysis:
 - Recurrence test: [Will similar events recur if not addressed? Yes/No + rationale]
 - Scope test: [Could this affect other products/processes? Assessment]
 
+### Supporting Documents Referenced
+
+[Documents found and used during the analysis, with source locations]
+- [document name] — [where found] — [how it informed the analysis]
+
 ### Recommended CAPA Focus
 
 **Corrective**: [What should be done to address the root cause for this specific event]
@@ -119,3 +148,9 @@ Output the completed root cause analysis:
 
 [Recommend running /generate-capa if CAPA is warranted]
 ```
+
+## Notes
+
+- All document searches are assistive — surface what you find during the conversation, let the user confirm relevance. Never silently incorporate a document into the analysis.
+- Present documents as they become relevant to the user's line of thinking, not all at once at the start. This command is a conversation, not a report.
+- When no connected systems are available, the workflow functions identically to the non-connected version.

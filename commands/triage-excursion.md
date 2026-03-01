@@ -7,6 +7,8 @@ argument-hint: "<temperature data, monitoring report, or event description>"
 
 Rapidly triage an incoming temperature excursion event. Classify the event for routing: document and close, investigate, or escalate immediately.
 
+Speed matters here — a 5-minute triage that correctly routes is more valuable than a 2-hour analysis that delays response. Document searches in this command are quick lookups to inform the screen, not deep research.
+
 ## Invocation
 
 ```
@@ -35,6 +37,15 @@ You need four things to triage. Ask for anything missing:
 
 If the user provides partial information, proceed with what's available and note assumptions. Flag any critical unknowns.
 
+#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+
+Once the product is identified, do a quick lookup — not a deep search:
+
+- **Product specifications**: Search for storage requirements and freeze sensitivity for the named product. A junior may not know off the top of their head whether a biologic is freeze-sensitive — this is the kind of thing a senior just knows.
+- **Previous excursions**: Quick search for recent excursion events involving the same product or shipment. This directly informs the "cumulative exposure" screening check in Step 4 — if there was an excursion on this same lot last week, the triage classification escalates.
+
+Keep these searches fast. If they don't return results quickly, move on — the user can provide the information.
+
 ### Step 3: Load QA Playbook
 
 Check for a configured playbook in local settings (e.g., `coldchain.local.md`).
@@ -61,7 +72,7 @@ Evaluate the excursion against screening criteria:
 | **Within temporary range** | Is the excursion within the playbook's acceptable temporary range? |
 | **Duration** | Is the duration within acceptable limits for the temperature reached? |
 | **Data completeness** | Is continuous monitoring data available for the full event? |
-| **Cumulative exposure** | Has this product/shipment had previous excursion events? |
+| **Cumulative exposure** | Has this product/shipment had previous excursion events? (If previous events were found in Step 2, factor them in here) |
 | **Distribution status** | Has the product been distributed to patients or healthcare facilities? |
 | **Product type** | Is this a biologic, small molecule, or combination product? (affects sensitivity assessment) |
 
@@ -103,7 +114,7 @@ Evaluate the excursion against screening criteria:
 | Temporary Range | [PASS/FLAG/FAIL] | [details] |
 | Duration | [PASS/FLAG/FAIL] | [details] |
 | Data Completeness | [PASS/FLAG/FAIL] | [details] |
-| Cumulative Exposure | [PASS/FLAG/FAIL] | [details] |
+| Cumulative Exposure | [PASS/FLAG/FAIL] | [details — note any prior events found in connected systems] |
 | Distribution Status | [PASS/FLAG/FAIL] | [details] |
 
 ## Issues Found
@@ -116,6 +127,7 @@ Evaluate the excursion against screening criteria:
 ## Recommendation
 
 [Specific next step: document and close, initiate investigation, or escalate immediately]
+[If YELLOW or RED: suggest running /investigate-deviation for full investigation]
 
 ## Next Steps
 
@@ -129,3 +141,4 @@ Evaluate the excursion against screening criteria:
 - If the product is already distributed and the classification is YELLOW or RED, immediately flag the potential need for market action assessment
 - If data is insufficient to classify with confidence, classify at the higher severity level
 - This is a screening tool — always recommend full investigation for any event the user is uncertain about
+- Document searches in this command are quick lookups only. If a search is slow or returns too many results, skip it and ask the user — don't let document access slow down triage
