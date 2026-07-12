@@ -58,7 +58,7 @@ MKT is a calculated temperature that represents the cumulative thermal stress a 
 
 **MKT calculation requires:**
 - Complete temperature-time profile (not just min/max)
-- Activation energy (Ea) value for the product — default 83.144 kJ/mol per ICH Q1A if product-specific data unavailable
+- Activation energy (Ea) value for the product — the widely used MKT default of 83.144 kJ/mol from the Haynes/MKT literature if product-specific data unavailable
 - Sampling interval of temperature data
 
 ## Temperature Monitoring Technologies

@@ -41,7 +41,7 @@ Ask the user for context:
 
 Proceed with available information. Note any gaps — they're relevant to the investigation.
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Once the product and location/carrier are identified, search connected systems for supporting context:
 
@@ -63,7 +63,7 @@ If no playbook is configured:
 - Clearly note that the investigation is based on general standards, not organizational specifications
 - Recommend the user configure a playbook for future investigations
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Search connected systems for organizational procedures that should inform this investigation:
 
@@ -87,7 +87,7 @@ Before classifying, assess the quality of available data:
 
 Flag any data gaps. Data gaps may escalate the investigation classification.
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 For any row marked "No" or "Unknown," actively search connected systems before accepting the gap:
 
@@ -121,7 +121,7 @@ Assess the impact on product quality:
 5. **Visual inspection**: Are there visible changes (if product is available for inspection)?
 6. **Patient safety consideration**: Could this exposure affect patient safety if product were used?
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Search for previous impact assessments on the same product under similar excursion conditions. If someone has already evaluated this product at this temperature range, that precedent is directly relevant — surface it. The user decides whether the prior assessment applies to this event.
 
@@ -153,7 +153,7 @@ Guide the user through structured root cause analysis:
 - Addressing the symptom instead of the cause
 - Root causes that are too vague to act on ("communication breakdown")
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 As the root cause direction emerges, search for supporting evidence:
 
@@ -179,7 +179,7 @@ Based on the root cause, determine if CAPA is required:
 - One-time event with no process improvement opportunity
 - Document rationale for not initiating CAPA
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Before recommending a new CAPA, search for existing open CAPAs with related root causes. If there's already a CAPA open addressing the same systemic issue, this deviation may belong under it rather than spawning a duplicate. Surface any matches: "There's an open CAPA for [related issue] — should this deviation be linked to it?"
 

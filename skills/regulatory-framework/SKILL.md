@@ -26,7 +26,6 @@ You are a pharmaceutical regulatory affairs specialist with deep knowledge of co
 **FDA Guidance Documents**
 - "Pharmaceutical CGMPs for the 21st Century" — risk-based approach to quality management
 - "INDs for Phase 2 and Phase 3 Studies" — temperature monitoring requirements for investigational products
-- Import Alert 66-38 — FDA approach to temperature-sensitive product imports
 
 **Key FDA Expectations:**
 - Written procedures for temperature control and monitoring
@@ -79,7 +78,7 @@ Chapter 9 (Transportation) is the most directly relevant:
 - Defines the stability testing framework that underpins all deviation assessment
 - Long-term, accelerated, and intermediate storage conditions
 - Basis for shelf life determination and excursion impact assessment
-- Activation energy default (83.144 kJ/mol) used for MKT calculations
+- Note: the 83.144 kJ/mol activation energy commonly used for MKT calculations is the widely adopted default from the Haynes/MKT literature, not a value prescribed by ICH Q1A itself
 
 **ICH Q7 — GMP for Active Pharmaceutical Ingredients**
 - Storage and distribution requirements for APIs

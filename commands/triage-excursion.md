@@ -37,7 +37,7 @@ You need four things to triage. Ask for anything missing:
 
 If the user provides partial information, proceed with what's available and note assumptions. Flag any critical unknowns.
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Once the product is identified, do a quick lookup — not a deep search:
 
@@ -82,7 +82,7 @@ Evaluate the excursion against screening criteria:
 - All screening criteria passed
 - Excursion within acceptable temporary range and duration
 - No freeze event, no data gaps, no prior excursions
-- **Route**: Document in quality system, release normally, include in trending
+- **Route**: Document in quality system; screening outcome is no excursion-driven hold indicated, with disposition remaining with authorized personnel per site procedures; include in trending
 
 #### YELLOW — Investigation Required
 - One or more criteria flagged but exposure may be acceptable with assessment

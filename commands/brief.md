@@ -29,14 +29,14 @@ Generate a morning operations summary covering:
 4. **Recent Events**: Any excursion events from the last 24 hours requiring triage
 5. **Action Items**: Priority tasks for today based on due dates and severity
 
-#### Document search (if ~~Office Suite~~, ~~Document Management~~, ~~Chat~~, or ~~Project Tracking~~ connected)
+#### Document search (if **Office Suite**, **Document Management**, **Chat**, or **Project Tracking** connected)
 
 This mode is where connectors make the biggest difference. Search across connected systems to build the picture:
 
-- **~~Document Management~~**: Search for open deviation reports, CAPA records with approaching due dates, investigation documents marked as in-progress
-- **~~Office Suite~~**: Check email for deviation notifications, excursion alerts, or QA-related messages from the last 24 hours. Check calendar for audit dates, CAPA review meetings, or regulatory deadlines.
-- **~~Chat~~**: Search for recent excursion alerts, escalation messages, or QA team communications
-- **~~Project Tracking~~**: Search for open QA tasks, overdue items, or approaching deadlines
+- **Document Management**: Search for open deviation reports, CAPA records with approaching due dates, investigation documents marked as in-progress
+- **Office Suite**: Check email for deviation notifications, excursion alerts, or QA-related messages from the last 24 hours. Check calendar for audit dates, CAPA review meetings, or regulatory deadlines.
+- **Chat**: Search for recent excursion alerts, escalation messages, or QA team communications
+- **Project Tracking**: Search for open QA tasks, overdue items, or approaching deadlines
 
 Present what you find organized by urgency, not by source system. The user doesn't care which system the information came from — they care what needs attention.
 
@@ -81,7 +81,7 @@ Analyze deviation patterns over a defined period:
 3. Identify the top 3 systemic issues that, if addressed, would have the largest impact on deviation reduction
 4. Recommend targeted actions
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Search for deviation investigation reports and CAPA records within the specified timeframe. The more records found, the stronger the trending analysis. For each record, extract:
 
@@ -108,7 +108,7 @@ Prepare for an upcoming regulatory or client audit:
    - **Strengths to highlight**: Well-investigated deviations, effective CAPAs, trend improvements
 3. Recommend specific preparation actions with priority and timeline
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Audit prep is where document access is most valuable. Search for:
 

@@ -26,7 +26,7 @@ Ask for or locate:
 - **Scope assessment**: Could this root cause affect other products, shipments, or processes?
 - **Urgency**: Is there a regulatory driver, recurring event, or patient safety concern?
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Search connected systems for context that should inform CAPA design:
 
@@ -45,7 +45,7 @@ Before designing CAPA, confirm the root cause is:
 
 If the root cause seems superficial (e.g., "human error," "communication breakdown"), push back and suggest deeper analysis before proceeding.
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 If pushing back on a weak root cause, search for the original investigation report to reference the full root cause analysis. This avoids re-doing work — the deeper analysis may already exist in the investigation but got summarized too aggressively when carried forward to the CAPA.
 
@@ -61,7 +61,7 @@ For each proposed action:
    - Elimination > Substitution > Engineering control > Administrative control > Detection
 5. Flag if the proposed action is only administrative (retraining, procedure update) — recommend supplementing with higher-level controls where feasible
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Search for the SOP or procedure that the corrective action will modify. If the action is "update shipping procedure to require priority service," find the current shipping procedure so the user can see exactly what needs to change. This turns a vague action into a specific one — "update Section 4.3 of SOP-SHIP-001 to add carrier service level requirements" is a better corrective action than "update the shipping procedure."
 
@@ -80,7 +80,7 @@ Ask: "Where else in the operation could this same root cause create a problem?"
 
 Design actions that address the broader vulnerability, not just the specific instance.
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 This is where document access makes preventive actions concrete instead of theoretical. Search for:
 
@@ -101,7 +101,7 @@ For each CAPA, define how you will KNOW it worked:
 
 Effectiveness criteria must be defined NOW, not at closure. This is a common audit finding.
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 Search for effectiveness criteria from previous CAPAs addressing similar root causes. Good effectiveness criteria are hard to write from scratch — seeing how the organization has measured similar things before gives the user a concrete reference point. If previous criteria were weak (e.g., "no recurrence" with no defined monitoring method), note that too — it's a chance to do it better this time.
 

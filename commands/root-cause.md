@@ -25,7 +25,7 @@ Ask the user to describe the deviation event:
 - What product(s) were affected?
 - What was the immediate cause? (the thing that directly caused the temperature excursion)
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 If the user references a deviation ID or an existing investigation, search for the investigation report. Pull the event description and any work already done rather than making the user re-state it. Present what you find: "I found the investigation report for this deviation — does this event description match what you're analyzing?"
 
@@ -82,7 +82,7 @@ After mapping all contributing factors, ask: "Which of these factors, if they ha
 4. Continue decomposition until reaching basic events
 5. Identify the critical path — which branch of failures actually led to the event?
 
-#### Document search during analysis (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search during analysis (if **Office Suite** or **Document Management** connected)
 
 As the analysis progresses and a direction emerges, search for supporting evidence:
 
@@ -101,7 +101,7 @@ Before finalizing, test the root cause:
 - **Scope test**: Could this root cause be causing problems in other areas we haven't identified?
 - **Specificity test**: Is the root cause specific enough to design an actionable CAPA? ("Inadequate procedures" is too vague. "Shipping procedure does not specify carrier service level for cold chain products" is actionable.)
 
-#### Document search (if ~~Office Suite~~ or ~~Document Management~~ connected)
+#### Document search (if **Office Suite** or **Document Management** connected)
 
 The scope test benefits most from document access. Search for other processes, products, or locations where the identified root cause could be creating the same vulnerability. If the root cause is "shipping procedure doesn't specify carrier service level," search for other shipping or logistics procedures with the same gap. Surface what you find so the user can assess scope realistically rather than guessing.
 

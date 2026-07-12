@@ -14,7 +14,8 @@ An AI-powered quality assurance plugin for pharmaceutical cold chain operations,
 ## Installation
 
 ```
-claude plugins add coldchain-qa
+/plugin marketplace add third-order-labs/claude-plugins
+/plugin install coldchain-qa@third-order-labs-plugins
 ```
 
 ## Quick Start
@@ -22,7 +23,8 @@ claude plugins add coldchain-qa
 ### 1. Install the plugin
 
 ```
-claude plugins add coldchain-qa
+/plugin marketplace add third-order-labs/claude-plugins
+/plugin install coldchain-qa@third-order-labs-plugins
 ```
 
 ### 2. Configure your QA playbook
@@ -103,7 +105,7 @@ In your project's `.claude/` directory, create a `coldchain.local.md` file:
 
 ### 3. Connect your tools
 
-The plugin works best when connected to your existing tools via MCP. See [CONNECTORS.md](CONNECTORS.md) for supported integrations.
+The plugin works best when connected to your existing tools via MCP. Connectors are opt-in: copy the bundled `.mcp.json.example` to `.mcp.json` and edit it to enable the servers you want. See [CONNECTORS.md](CONNECTORS.md) for supported integrations.
 
 ## Commands
 
@@ -190,7 +192,7 @@ Generate a CAPA document from investigation findings. Includes root cause, corre
 ```
 coldchain-qa/
 ├── .claude-plugin/plugin.json
-├── .mcp.json
+├── .mcp.json.example
 ├── README.md
 ├── commands/
 │   ├── investigate-deviation.md

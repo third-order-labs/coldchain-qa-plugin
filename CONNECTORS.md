@@ -39,7 +39,7 @@ As MCP servers become available for these systems, the plugin would benefit from
 
 ## Configuration
 
-Edit `.mcp.json` to configure connections for your specific tool stack. Example:
+Connectors are opt-in. The plugin ships with a `.mcp.json.example` template but no active `.mcp.json`, so a fresh install does not inherit any live servers. To enable connectors, copy the example to `.mcp.json` and edit it for your specific tool stack. Example:
 
 ```json
 {

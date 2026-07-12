@@ -74,7 +74,7 @@ The excursion falls within defined acceptable parameters. Product quality is not
 - Document the event in quality system (brief record)
 - Confirm against playbook criteria
 - No quarantine required
-- Release normally
+- Screening outcome: no excursion-driven hold indicated; disposition remains with authorized personnel per site procedures
 - Include in trending data
 
 ### YELLOW — Investigation Required

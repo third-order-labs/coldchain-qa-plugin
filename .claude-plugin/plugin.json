@@ -1,8 +1,19 @@
 {
   "name": "coldchain-qa",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Investigate temperature deviations, triage excursions, perform root cause analysis, and manage CAPAs for pharmaceutical cold chain operations. Configurable to your organization's product specifications, temperature tolerances, and regulatory requirements.",
   "author": {
     "name": "Ian Jones"
-  }
+  },
+  "repository": "https://github.com/third-order-labs/coldchain-qa-plugin",
+  "keywords": [
+    "cold-chain",
+    "pharmaceutical",
+    "quality-assurance",
+    "temperature-excursion",
+    "deviation-investigation",
+    "capa",
+    "gdp",
+    "regulatory-compliance"
+  ]
 }
